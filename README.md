@@ -1,2 +1,1 @@
-# -JARVIS-Android
-Iron man style hindi odia assistant 
+JARVIS Android starter. Hindi/Odia voice selection, tap-to-speak, basic Hey Jarvis phrase check and a few commands. Wake phrase is checked only after tapping the mic; not always-on. Online AI is not connected yet. GitHub Actions builds a debug APK on push to main; download artifact named JARVIS-debug-apk from Actions.
